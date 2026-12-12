@@ -1,1 +1,1 @@
-﻿Santé du Dragon Spectral : <value=health><br>Dommages : <value=min_damage> - <value=max_damage>.
+﻿Santé de l'Avatar : <value=health><br>Dommages : <value=min_damage> - <value=max_damage>

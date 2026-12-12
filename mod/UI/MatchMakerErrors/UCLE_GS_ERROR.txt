@@ -1,0 +1,2 @@
+﻿Opération échouée
+Le service H5 Lobby <value=ServiceName> a renvoyé l'erreur <value=ErrorCode>

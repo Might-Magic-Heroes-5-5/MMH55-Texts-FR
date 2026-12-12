@@ -1,2 +1,1 @@
-﻿+5 en Attaque<br><br><color=orange>
-Manticores<color_default><br>Sacrifiez cet artefact dans un temple et il invoquera un peloton de Manticores. La taille de ce groupe est égale à 2*nombre de semaines écoulées.
+﻿Augmente de +3 l'Attaque du porteur. (Main gauche)

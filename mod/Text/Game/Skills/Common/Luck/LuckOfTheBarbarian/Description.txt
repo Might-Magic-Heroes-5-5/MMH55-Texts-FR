@@ -1,1 +1,1 @@
-﻿Augmente de 20% la Résistance à la Magie des créatures de l'armée du Héros dès lors que sa Chance est positive.
+﻿Augmente de 5% la Résistance à la Magie des créatures de l'armée du Héros pour chacun de ses points de Chance.

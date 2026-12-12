@@ -1,5 +1,1 @@
-﻿+2 de Puissance Magique<br>
-+2 d'Esprit<br>
--50% à la quantité d'élémentaires invoqués par les héros ennemis<br>
--50% de PdV à Essaim, Phénix & Barrière de Lames invoqués par l'ennemi<br>
-Accorde la capacité Bannissement.
+﻿Offre au porteur une grande chance de faire échouer les sorts de l'Ecole de l'Invocation ennemis, et lui accorde la capacité Bannissement.

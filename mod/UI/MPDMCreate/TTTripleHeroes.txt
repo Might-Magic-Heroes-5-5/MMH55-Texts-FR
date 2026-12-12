@@ -1,1 +1,1 @@
-﻿Chess mode in 3x3 format, where each player has three armies and can switch between them during combat.
+﻿Duel entre deux joueurs : chaque joueur possède 3 armées et peut passer de l'une à l'autre pendant le combat.

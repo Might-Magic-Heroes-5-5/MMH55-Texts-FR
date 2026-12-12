@@ -1,2 +1,1 @@
-﻿+3 en Défense<br>
-Octroie 50% de protection contre le Feu
+﻿Augmente de +2 la Défense du porteur et lui accorde 50% de protection contre le Feu.

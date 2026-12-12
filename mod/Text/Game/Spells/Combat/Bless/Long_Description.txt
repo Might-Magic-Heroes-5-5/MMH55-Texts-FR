@@ -1,1 +1,1 @@
-﻿Augmente les dégâts minimums de la cible jusqu'à ses dégâts maximums. Si la cible est sous l'influence du sort Faiblesse, elle sera purifiée. L'effet ne peut excéder 100%.
+﻿Augmente les dommages infligés par la créature alliée ciblée pendant une durée déterminée par la Puissance Magique du lanceur.

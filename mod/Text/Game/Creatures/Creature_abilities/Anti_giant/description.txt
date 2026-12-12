@@ -1,1 +1,1 @@
-﻿L'Attaque et la Défense de cette créature augmentent temporairement de +6, si la cible est une Grande Créature.
+﻿Augmente temporairement de +4 l'Attaque et la Défense de cette créature si sa cible est une Grande créature.

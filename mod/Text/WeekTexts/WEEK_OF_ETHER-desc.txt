@@ -1,1 +1,1 @@
-﻿Coût des sorts doublé.
+﻿Le coût en Mana des sorts est doublé.

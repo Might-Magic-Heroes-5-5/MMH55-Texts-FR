@@ -1,0 +1,1 @@
+﻿Un autre joueur a été déconnecté du H5 Lobby. Si vous jouiez sur le serveur de Classement, vos points n'ont pas été enregistrés.

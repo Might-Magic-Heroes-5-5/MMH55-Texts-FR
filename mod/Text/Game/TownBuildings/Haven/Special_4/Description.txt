@@ -1,1 +1,1 @@
-﻿Accorde au héros visiteur +500 points de mouvement pendant un jour et +250 points de mouvement jusqu'à la fin de la semaine.
+﻿Les Ecuries permettent au Héros qui les visite de bénéficier d'un bonus de Points de Mouvement jusqu'à la fin de la semaine.

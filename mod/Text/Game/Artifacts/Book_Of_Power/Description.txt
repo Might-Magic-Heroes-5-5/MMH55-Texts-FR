@@ -1,7 +1,1 @@
-﻿+1 de Puissance Magique<br>
-+1 d'Esprit<br>
-Accorde la possibilité d'apprendre n'importe quel sort de niveau 4 si le héros possède la capacité Omniscience des Arcanes.<color_default><br>
-+2 de Puissance Magique si le héros possède Apprentissage Avancé<br>
-+2 d'Esprit si le héros possède Apprentissage Avancé<br>
-+3 de Puissance Magique si le héros possède Apprentissage Expert<br>
-+3 d'Esprit si le héros possède Apprentissage Expert
+﻿Augmente de +1 l'Esprit et la Puissance Magique du porteur s'il ne dispose pas de la capacité Apprentissage. Si le porteur dispose de cette capacité, augmente de +2 son Esprit et sa Puissance Magique au niveau de maîtrise Pratique, et de +3 au niveau de maîtrise Avancé. Si le porteur dispose de l'aptitude Compréhension de la Magie, il devient capable d'apprendre les sorts du Quatrième Cercle.

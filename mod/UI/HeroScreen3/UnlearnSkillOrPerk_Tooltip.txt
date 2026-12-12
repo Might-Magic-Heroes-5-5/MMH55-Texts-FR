@@ -1,1 +1,1 @@
-﻿Oublier la Compétence ou la Capacité sélectionnée<hotkey=hero_unlearn_skill>
+﻿Oublier une compétence ou une capacité<hotkey=hero_unlearn_skill>

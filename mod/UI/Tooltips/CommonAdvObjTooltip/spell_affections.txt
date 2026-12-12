@@ -1,1 +1,1 @@
-﻿<br><tooltip_bright><br>Affecté par :<br><color_positive><value=our_affections><br><color_negative><value=enemy_affections>
+﻿<tooltip_bright><br>Affecté(e) par :<br><color_positive><value=our_affections><color_negative><value=enemy_affections>

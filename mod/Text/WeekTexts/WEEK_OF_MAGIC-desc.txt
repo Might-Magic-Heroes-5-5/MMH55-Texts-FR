@@ -1,1 +1,1 @@
-﻿Le coût des sorts est réduit de moitié pendant les combats.
+﻿Lors des combats, le coût en Mana des sorts est réduit de 50%.

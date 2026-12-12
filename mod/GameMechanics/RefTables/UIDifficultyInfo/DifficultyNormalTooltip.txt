@@ -1,4 +1,1 @@
-﻿Human Resources:20000/10/20
-AI Resources:20000/10/20
-Neutrals: 1.1 + (*1.13 per week)
-Experience: x/1.1
+﻿Ce niveau de difficulté est recommandé aux joueurs qui connaissent déjà la série. Attention : le niveau de difficulté affecte de nombreux paramètres du jeu.

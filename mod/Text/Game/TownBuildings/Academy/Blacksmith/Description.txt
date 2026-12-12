@@ -1,1 +1,1 @@
-﻿Le Forgeron vous permet d'équiper vos armées d'une Machine de Guerre.
+﻿Le Forgeron vous permet d'équiper vos armées d'une <value=warmachine>. Les autres Machines de Guerre peuvent être achetées au triple du prix.

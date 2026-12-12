@@ -1,1 +1,1 @@
-﻿<h2><color_title>Créatures ressuscitées : <value=count>
+﻿<h1>Créatures ressuscitées : <value=count>

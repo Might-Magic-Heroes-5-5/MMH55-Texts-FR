@@ -1,1 +1,1 @@
-﻿Cette créature est immunisée contre les sorts de Contrôles Mentaux.
+﻿Aucune forme de Contrôle Mental ne peut affecter cette créature.

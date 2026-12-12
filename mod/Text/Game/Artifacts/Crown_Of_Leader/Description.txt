@@ -1,4 +1,1 @@
-﻿+3 de Moral<br>
-+250 Or par jour à la capacité Fortuné<br>
-+100% d'efficacité à la capacité Diplomatie<br>
-+100% de Renforts à la capacité Recrutement
+﻿Augmente de +1 le Moral du porteur. Double les effets des capacités Fortuné, Diplomatie et Recrutement.

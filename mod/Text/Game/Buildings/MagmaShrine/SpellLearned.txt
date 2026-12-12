@@ -1,1 +1,1 @@
-﻿Le Sort Runique <value=spell> a été appris.
+﻿Sort Runique <value=spell> appris.

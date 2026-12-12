@@ -1,2 +1,1 @@
-﻿+1 d'Esprit<br>
-+25% de Points de Mouvement en mer
+﻿Augmente la vitesse de déplacement sur mer du porteur.

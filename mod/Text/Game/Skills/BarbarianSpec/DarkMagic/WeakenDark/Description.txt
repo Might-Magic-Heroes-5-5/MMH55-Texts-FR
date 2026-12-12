@@ -1,1 +1,1 @@
-﻿La Puissance Magique du héros est augmentée de +2 et si quelqu'un lance un sort de Magie des Ténèbres, sa Puissance Magique est considérée comme inférieure de 15 % à la normale.
+﻿Lorsqu'un ennemi lance un sort de l'Ecole des Ténèbres, sa Puissance Magique est considérée comme inférieure de 25% à sa valeur réelle.

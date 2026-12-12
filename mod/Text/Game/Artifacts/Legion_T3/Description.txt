@@ -1,5 +1,5 @@
 ﻿+1 en Défense si équipé<br><br>
-Au début de chaque semaine, un peloton d'unités de rang 3 de la faction du héros rejoindra son armée, à condition qu'un peloton de cette unité soit déjà présente. La taille des renforts correspond à l'Esprit du porteur.
+Au début de chaque semaine, un nombre de créatures de rang 3 de la faction du Héros rejoindra son armée, à condition qu'une créature de cette unité soit déjà présente. La taille des renforts correspond à l'Esprit du porteur.
 <br><color=orange>Insignes de la Légion<br><color_default>
 Offrez les 7 Insignes de la Légion sur un autel sacrificiel pour une récompense unique.
 <br><color=yellow>Sac à dos<color_default><br>

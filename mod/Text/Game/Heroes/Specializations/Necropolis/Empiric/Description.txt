@@ -1,1 +1,1 @@
-﻿Embaumeur : La Tente de Premiers Soins soigne 4 points de vie supplémentaires par niveau de Défense du héros, mais le héros commence avec une Défense de -1.
+﻿Augmente de +5 par Niveau du Héros le nombre de points de vie restaurés par la Tente de Premiers Soins. Augmente également les dommages infligés par Charnier.

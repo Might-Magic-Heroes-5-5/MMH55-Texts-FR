@@ -1,1 +1,1 @@
-﻿La créature attaque simultanément toutes les entités ennemies autour d'elle.
+﻿Cette créature attaque simultanément toutes les cases adjacentes, infligeant des dommages aux unités ennemies qui s'y trouvent.

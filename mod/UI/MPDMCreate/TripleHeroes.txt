@@ -1,1 +1,1 @@
-﻿<value_name>3x3 Mode
+﻿<value_name>Mode 3x3

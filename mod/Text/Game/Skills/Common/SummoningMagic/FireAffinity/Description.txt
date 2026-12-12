@@ -1,1 +1,1 @@
-﻿Enseigne le sort Mur de Flammes au Héros, et le contraint à invoquer uniquement des Elémentaires de Feu, peu importe les circonstances. Augmente de 40% le nombre d'Elémentaires invoqués.
+﻿Enseigne le sort Invocation d'Elémentaires au Héros, mais ne permet d'invoquer que des Elémentaires de Feu. Augmente de 40% le nombre d'Elémentaires invoqués.

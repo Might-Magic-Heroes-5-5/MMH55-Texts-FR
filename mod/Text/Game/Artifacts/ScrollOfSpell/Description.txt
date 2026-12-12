@@ -1,3 +1,1 @@
-﻿+2 d'Esprit<br>
-Accorde le sort <value=spell_name>.
-<br><color_default>Les Barbares ne peuvent pas lancer le sort mais reçoivent le bonus de Connaissance.
+﻿Ce parchemin peut être utilisé pour lancer le sort <value=spell_name> avec un effet équivalent au niveau de maîtrise Pratique (ou plus si le niveau de maîtrise du Héros est supérieur).

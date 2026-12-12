@@ -1,1 +1,1 @@
-﻿Diminue de 15% les dégâts infligés à vos créatures par les attaques à distance.
+﻿Réduit de 20% les dommages infligés à vos créatures par les attaques à distance.

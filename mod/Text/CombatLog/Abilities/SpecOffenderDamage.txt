@@ -1,1 +1,1 @@
-﻿<value=source_color><value=source> attacks <value=target> using his specialization :<value=font> <value=damage> damage dealt (<value=dead> died).
+﻿<value=source_color><value=source> attaque <value=target> grâce à sa capacité Agresseur : <value=font><value=damage> pts de dommages infligés, <value=dead> mort(s).

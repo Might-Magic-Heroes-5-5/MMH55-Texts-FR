@@ -1,1 +1,1 @@
-﻿<color=red>Oui<color=white>
+﻿Oui

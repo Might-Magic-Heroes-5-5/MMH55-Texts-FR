@@ -1,1 +1,1 @@
-﻿Le héros apprend le sort Grâce de Force et bénéficie d'effets de masse pour Grâce de Force et Grâce de Pureté.<br><color_default>Les sorts de masse touchent toutes les cibles avec un effet 25 % plus faible et coûtent quatre fois plus de mana, mais sont toujours lancés aussi vite que si le héros possédait une maîtrise Avancée en Sorcellerie.
+﻿Octroie un effet de masse au sort Grâce de Force et un effet de zone au sort Grâce de Pureté, mais double leur coût en Mana. Le Héros ne consomme que la moitié de son Initiative pour lancer ces sorts.

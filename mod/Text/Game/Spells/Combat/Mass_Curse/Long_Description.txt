@@ -1,1 +1,1 @@
-﻿Abaisse les dégâts maximums de toutes les cibles ennemies jusqu'à leurs dégâts minimums. Si la cible est sous l'influence du sort Grâce de Force, elle sera purifiée. L'effet ne peut excéder 100%.
+﻿La créature ennemie ciblée infligera le minimum de dommages au combat pendant une durée déterminée par la Puissance Magique du lanceur. Affecte également les créatures situées à proximité de la cible.

@@ -1,1 +1,1 @@
-﻿Augmente l'attaque et la défense de la créature de 10 pendant un tour.
+﻿Augmente de 100% la Défense et l'Attaque de la créature, et lui accorde 50% de Résistance à la Magie, et ce pendant un tour. Inefficace sur les Dragons.

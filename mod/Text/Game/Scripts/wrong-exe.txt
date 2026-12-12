@@ -1,0 +1,14 @@
+﻿Bonjour !
+
+Il semblerait que le jeu ait été lancé avec le mauvais fichier exécutable.
+Cela risque de causer des problèmes en cours de partie, le jeu va donc se fermer.
+Veuillez utiliser les exécutables fournis par le mod :
+- MMH55_64.exe - pour le jeu en solo et multijoueur
+- MMH55_Utility_64.exe - pour les parties multijoueur en réseau local avec des joueurs IA
+
+Si vous souhaitez enregistrer vos heures de jeu sur Gog/Steam, consultez le guide d'installation :
+www.moddb.com/mods/might-magic-heroes-55/
+tutorials/mmh55-installation-upgrade
+
+Cordialement,
+L'équipe MMH55

@@ -1,1 +1,1 @@
-﻿Réduit de -1 la Chance de l'ennemi.
+﻿Réduit de -2 la Chance de l'ennemi.

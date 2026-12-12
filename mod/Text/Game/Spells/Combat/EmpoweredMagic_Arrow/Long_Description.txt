@@ -1,1 +1,1 @@
-﻿Tire une flèche magique qui inflige des dégâts non élémentaires à la créature ennemie sélectionnée.
+﻿Inflige des dommages magiques à la créature ennemie ciblée. L'Amplification augmente de 50% les dommages infligés, mais double le coût en Mana.

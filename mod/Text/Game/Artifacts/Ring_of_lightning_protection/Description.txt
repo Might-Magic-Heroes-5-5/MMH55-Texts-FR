@@ -1,2 +1,1 @@
-﻿+2 de Defense<br>
-Augmente de +40% la résistance aux sorts d'Air.
+﻿Accorde 50% de protection contre la Foudre.

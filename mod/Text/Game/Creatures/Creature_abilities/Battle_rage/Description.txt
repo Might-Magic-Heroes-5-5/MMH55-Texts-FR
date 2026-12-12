@@ -1,1 +1,1 @@
-﻿Lorsque cette créature subit des dégâts, son Initiative est augmentée de +2 et son Attaque de +8. L'effet dure 2 tours.
+﻿Augmente temporairement de +2 l'Initiative et de +5 l'Attaque de cette créature lorsqu'elle subit des dommages.

@@ -1,1 +1,1 @@
-﻿Contrôleur Mental : Le héros gagne +1 de Puissance Magique tous les 7 niveaux et le sort Confusion a pour effet supplémentaire de diminuer le mana de la cible d'un point par niveau du héros.
+﻿En plus de provoquer des trous de mémoire, le sort Hex de Confusion réduit de -1 par Niveau du Héros le Mana de sa cible.

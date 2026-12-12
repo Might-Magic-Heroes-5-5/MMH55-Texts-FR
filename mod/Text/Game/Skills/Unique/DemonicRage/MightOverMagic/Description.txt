@@ -1,1 +1,1 @@
-﻿Réduit la Puissance Magique du héros ennemi d'une valeur correspondant à la moitié de la Puissance Magique du Héros.
+﻿Réduit la Puissance Magique du Héros ennemi en fonction de la Puissance Magique du Barbare.

@@ -1,9 +1,9 @@
-﻿Permet d'ajuster la fréquence d'apparition d'un Héros parmi les pelotons de créatures neutres. Le Héros neutre sera de même Niveau que son adversaire. Non recommandé pour les cartes MMH5.5, puisque la puissance des créatures neutres y est déjà mise à niveau.
-
-Normal: Désactivé
-
-Difficile: 25% des pelotons
-
-Héroïque: 50% des pelotons
-
-Impossible: 90% des pelotons
+﻿Les Héros neutres soutiennent les unités en combat en lancant divers sorts de soutien ou d'affaiblissement.
+<br><left>
+<color=white>Normal<color_default>: Désactivé
+<color=white>Difficile<color_default>: 33% de chance par combat
+<color=white>Heroique<color_default>: 50% de chance par combat
+<color=white>Impossible<color_default>: À chaque combat
+<br><center>
+Le Héros s'adapte au niveau du Héros attaquant et apprend 5 sorts aléatoires.
+À la place, les Barbares apprennent Cri de Bataille, Appel de Sang, et Déchaînement.

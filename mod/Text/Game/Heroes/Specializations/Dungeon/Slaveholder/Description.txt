@@ -1,1 +1,1 @@
-﻿Esclavagiste : Tous les Minotaures, Champions Minotaures et Minotaures Dominants de l'armée du héros agissent immédiatement lorsque le combat commence. Tous les Minotaures et leurs améliorations de l'armée du héros gagnent également +1 en Attaque et en Défense tous les deux niveaux du héros, à partir du premier niveau.
+﻿Augmente de +1 l'Attaque et la Défense des Minotaures, des Champions Minotaures et des Minotaures Dominants de l'armée du Héros, et ce tous les deux Niveaux du Héros à partir du Niveau 1.

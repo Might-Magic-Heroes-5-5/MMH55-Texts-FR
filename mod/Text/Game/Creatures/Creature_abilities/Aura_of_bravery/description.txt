@@ -1,1 +1,1 @@
-﻿Le Moral de tous les alliés situés sur des cases adjacentes à celle ce cette créature ne peut pas être négatif.
+﻿Augmente de +1 le Moral de tous les alliés situés sur des cases adjacentes à celle ce cette créature.

@@ -1,1 +1,1 @@
-﻿Play duels between two heroes under perfectly equal conditions.
+﻿Dans ce mode, deux joueurs s'affrontent aux commandes d'armées pré-établies.

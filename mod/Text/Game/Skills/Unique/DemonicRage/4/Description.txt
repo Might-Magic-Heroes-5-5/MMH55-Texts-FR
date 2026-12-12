@@ -1,1 +1,1 @@
-﻿Permet aux créatures du Bastion de l'armée du Héros d'atteindre le troisième niveau de Rage Sanguinaire au fil de l'avancement d'un combat.
+﻿Réduit de 25% le nombre de points de Rage nécessaires aux créatures du Bastion de l'armée du Héros pour atteindre le niveau de Rage suivant.

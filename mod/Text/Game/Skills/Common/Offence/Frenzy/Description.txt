@@ -1,1 +1,1 @@
-﻿Augmente de 1 les dégâts minimum et maximum de chaque créature contrôlée par le héros.
+﻿Augmente de +1 les dommages infligés par toutes les créatures de l'armée du Héros (très efficace avec les armées de créatures de bas niveau).

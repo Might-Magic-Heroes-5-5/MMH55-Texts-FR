@@ -1,1 +1,1 @@
-﻿Les sorts de feu et de glace infligent 10 % de dégâts supplémentaires pendant les combats.
+﻿Lors des combats, les sorts des Magies du Feu et de la Glace infligent le double de dommages.

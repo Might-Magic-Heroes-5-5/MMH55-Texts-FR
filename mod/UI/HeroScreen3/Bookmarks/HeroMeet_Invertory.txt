@@ -1,1 +1,1 @@
-﻿Inventaires<hotkey=hero_equipment>
+﻿Inventaire<hotkey=hero_equipment>

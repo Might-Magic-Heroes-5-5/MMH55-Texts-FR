@@ -1,1 +1,1 @@
-﻿Compétence d'Aventure : Permet au héros de négocier efficacement avec les créatures hostiles. Augmente les chances et réduit les coûts des créatures qui souhaitent rejoindre votre armée.
+﻿Augmente les chances de réussite de négociations avec des créatures hostiles. Réduit le coût des créatures enrôlées de cette façon.

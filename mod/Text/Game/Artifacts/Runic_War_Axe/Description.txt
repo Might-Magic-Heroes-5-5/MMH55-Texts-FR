@@ -1,2 +1,1 @@
-﻿+5 en Attaque<br>
-+5 Mana après chaque bataille
+﻿Augmente de +2 l'Attaque et la Puissance Magique du porteur.

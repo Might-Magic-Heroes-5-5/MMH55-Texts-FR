@@ -1,0 +1,2 @@
+﻿MMH55_64.exe n'est pas adapté à la génération de cartes.
+Utilisez MMH55_Utility_64.exe ou MMH55_Editor_64.exe pour générer une carte.

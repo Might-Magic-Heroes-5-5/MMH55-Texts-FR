@@ -1,1 +1,1 @@
-﻿Augmente de 10% les dommages infligés au corps à corps par les créatures de l'armée du Héros.
+﻿Augmente de 5% les dommages infligés au corps à corps par les créatures de l'armée du Héros.

@@ -1,1 +1,1 @@
-﻿Double le Mana et la Puissance Magique de tous les lanceurs de sorts de l'armée du héros.
+﻿Double la réserve de Mana et la Puissance Magique de tous les jeteurs de sorts de l'armée du porteur.

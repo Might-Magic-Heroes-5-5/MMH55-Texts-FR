@@ -1,1 +1,1 @@
-﻿Cette créature bénéficie d'un bonus de Défense de +5 tant qu'elle demeure à sa position de départ.
+﻿Cette créature bénéficie d'un bonus de Défense tant qu'elle demeure à sa position de départ.

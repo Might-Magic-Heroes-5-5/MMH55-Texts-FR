@@ -1,1 +1,1 @@
-﻿Crée un Bouclier Magique autour de la cible, réduisant les dégâts à distance.
+﻿Réduit les dommages infligés à la créature alliée ciblée par les attaques à distance. Affecte également les créatures situées à proximité de la cible.

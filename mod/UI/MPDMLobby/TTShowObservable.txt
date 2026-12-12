@@ -1,1 +1,1 @@
-﻿Show Chess mode games that are full, but can be observed.
+﻿Montrer les parties en mode duel complètes mais qui peuvent être observées.

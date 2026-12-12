@@ -1,1 +1,1 @@
-﻿Fanatique : L'initiative de toutes les créatures de l'armée du héros est augmentée de 2,5% + 0,25% par niveau du héros.
+﻿Augmente de 1% par Niveau du Héros l'Initiative de toutes les créatures de son armée.

@@ -1,1 +1,1 @@
-﻿Moissonneur d'Ames : Un groupe de Fantômes apparaît à chaque fois qu'un peloton de créatures ennemies est éliminé au combat pour la durée du combat. Le nombre de Fantômes invoqués est égal au Niveau du Héros.
+﻿Un groupe de Fantômes apparaît à chaque fois qu'une unité ennemie est éliminée au combat. Le nombre de Fantômes invoqués dépend du Niveau du Héros. Ces Fantômes disparaissent à la fin du combat.

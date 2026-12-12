@@ -1,2 +1,1 @@
-﻿+2 en Défense<br>
-+20% de résistance aux sorts de Feu
+﻿Augmente de +3 l'Attaque du porteur et accorde 25% de Résistance au Feu à son armée.

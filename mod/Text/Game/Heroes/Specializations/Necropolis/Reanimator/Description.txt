@@ -1,1 +1,1 @@
-﻿Réanimateur : Augmente de +1 la Puissance Magique du héros lors du lancement du sort Réanimation et ce, tous les 3 Niveaux du Héros à partir du Niveau 1.
+﻿Augmente de +1 la Puissance Magique du Héros lors du lancement du sort Animation de Cadavre, et ce tous les cinq Niveaux du Héros à partir du Niveau 1.

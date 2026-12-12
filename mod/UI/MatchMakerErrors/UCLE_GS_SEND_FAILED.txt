@@ -1,0 +1,1 @@
+﻿Opération échouée. Le service H5 Lobby <value=ServiceName> n'a pas pu être contacté. Vérifiez votre connexion internet. Code d'erreur <value=ErrorCode>

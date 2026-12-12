@@ -1,1 +1,1 @@
-﻿Permet de rétablir une Rune (choisie au hasard s'il y en a plusieurs) placée sur une créature afin de prolonger son effet. Le Héros dépense un tour complet pour rénover une rune. Celle-ci devient à nouveau disponible au coût habituel après avoir été rétablie.
+﻿Permet de renforcer une Rune (choisie au hasard s'il y en a plusieurs) placée sur une créature afin de prolonger son effet, pour un coût équivalent à 50% de la valeur d'Initiative en cours.

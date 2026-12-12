@@ -1,1 +1,1 @@
-﻿Diminue la Vitesse de toutes les créatures ennemies de -1.
+﻿Réduit de -1 la Vitesse de toutes les créatures ennemies.

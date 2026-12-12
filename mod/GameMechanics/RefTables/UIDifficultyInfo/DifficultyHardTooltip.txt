@@ -1,4 +1,1 @@
-﻿Human Resources:15000/7/15
-AI Resources:30000/15/30
-Neutrals: 1.2 + (*1.14 per week)
-Experience: x/1.2
+﻿Ce niveau de difficulté est recommandé aux joueurs expérimentés. Attention : le niveau de difficulté affecte de nombreux paramètres du jeu.

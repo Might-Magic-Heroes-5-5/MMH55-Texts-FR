@@ -1,1 +1,1 @@
-﻿Réduit de 15% l'Initiative du Héros ennemi s'il lance un sort en combat.
+﻿Réduit de 20% l'Initiative du Héros ennemi s'il lance un sort en combat.

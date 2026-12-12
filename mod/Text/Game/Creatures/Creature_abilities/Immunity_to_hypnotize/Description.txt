@@ -1,1 +1,1 @@
-﻿Cette créature est immunisée contre le sort Hypnose.
+﻿Cette créature est immunisée contre le sort Hex d'Asservissement.

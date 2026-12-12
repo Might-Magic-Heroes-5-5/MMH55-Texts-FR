@@ -1,1 +1,1 @@
-﻿Accorde au héros en visite +400 points de Mouvement pendant une journée et +100 points de mouvement jusqu'à la fin de la semaine.
+﻿Augmente le nombre de Points de Mouvement d'un Héros jusqu'à la fin de la semaine.

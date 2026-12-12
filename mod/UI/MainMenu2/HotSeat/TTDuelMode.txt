@@ -1,1 +1,1 @@
-﻿Play duels between two heroes under perfectly equal conditions. To play against AI activate auto-combat for one player.
+﻿Jouez un Duel contre un autre joueur sur le même ordinateur

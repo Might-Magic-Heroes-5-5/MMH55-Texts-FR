@@ -1,1 +1,1 @@
-﻿Enseigne le sort Foudre au Héros et octroie un effet d'étourdissement de la première cible aux sorts Foudre et Chaîne de Foudre.<br><color_default>Les sorts maintiendront leurs cibles sous l'effet de choc pendant 0,4 tour, pendant lequel leur valeur ATB n'augmentera pas (une réduction effective de 0,4*Initiative/10).
+﻿Octroie un effet d'étourdissement de la première cible aux sorts Foudre et Chaîne de Foudre.

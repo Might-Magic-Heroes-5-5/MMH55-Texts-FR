@@ -1,2 +1,1 @@
-﻿+4 en Attaque<br>
-+4 de Puissance Magique
+﻿Accorde gratuitement au porteur un niveau de compétence primaire supplémentaire, même s'il est déjà au niveau Expert.
