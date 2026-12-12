@@ -1,1 +1,1 @@
-﻿<value=target_color>Spirit Link:<body_bright> <value=source>'s pain adds <value=damage> mana to <value=target>
+﻿<value=target_color>Stigmate du Nécromancien :<body_bright> la douleur de <value=source> ajoute <value=damage> mana à <value=target>.

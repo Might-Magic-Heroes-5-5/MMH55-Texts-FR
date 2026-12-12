@@ -1,1 +1,1 @@
-﻿Cette créature est plus grande que les autres et occupe quatre cases sur le terrain.
+﻿Cette créature est plus grande que les autres et occupe quatre cases du champ de bataille.

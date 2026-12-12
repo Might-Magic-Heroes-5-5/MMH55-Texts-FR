@@ -1,1 +1,1 @@
-﻿Inflige des dommages équivalant au Niveau du Héros * 10 à toutes les créatures ennemies non-volantes qui tentent de se déplacer.<br><color_default>Attention, les dommages ne sont pas multipliés par le nombre de cases parcourues sur le champ de bataille. 
+﻿Inflige des dommages en fonction du Niveau du Héros à toutes les créatures ennemies de combat au corps à corps qui tentent de se déplacer.

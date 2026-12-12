@@ -1,1 +1,1 @@
-﻿<color=red>Un autre héros visite la ville !
+﻿<color=red>Un autre Héros visite la ville !

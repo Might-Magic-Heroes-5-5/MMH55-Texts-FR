@@ -1,1 +1,1 @@
-﻿Retraite impossible. (Mode Duel)
+﻿Impossible de battre en retraite en mode Duel.

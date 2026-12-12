@@ -1,1 +1,1 @@
-﻿<value=source_color><value=source> hits favoured enemy <value=target> with a Critical Strike:<value=font> <value=damage> damage dealt (<value=dead> died).
+﻿<value=source_color><value=source> touche son ennemi intime <value=target> avec Attaque infernale :<value=font> <value=damage> pts de dommage infligés, <value=dead> mort(s).

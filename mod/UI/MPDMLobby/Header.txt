@@ -1,1 +1,1 @@
-﻿<h1> Chess Mode: Servers List
+﻿<h1>Mode Duel : liste des serveurs

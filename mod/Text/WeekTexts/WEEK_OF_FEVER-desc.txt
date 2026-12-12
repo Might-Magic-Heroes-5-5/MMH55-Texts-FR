@@ -1,1 +1,1 @@
-﻿La moitié des créatures de toutes les habitations meurent (il en reste au moins une). Seulement la moitié de la croissance pour toutes les créatures.
+﻿La production hebdomadaire de créatures dans toutes les structures est réduite de moitié par une épidémie (1 survivant au minimum).

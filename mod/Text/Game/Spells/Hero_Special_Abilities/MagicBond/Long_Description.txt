@@ -1,1 +1,1 @@
-﻿Capacité spéciale de combat. L'effet de chaque sort suivant frappant le peloton Marqué est doublé. De plus, chaque sort frappant une autre créature affectera également le peloton Marqué s'il y a assez de mana pour être relancé.
+﻿Permet au Héros d'établir une liaison magique avec une cible. Tout sort lancé sur cette cible par la suite voit son efficacité doublée. De plus, tout sort frappant une autre créature affectera également l'unité marquée si le lanceur possède assez de Mana.

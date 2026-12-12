@@ -1,2 +1,1 @@
-﻿<color_default>Amélioration du Colisée des Nuages.<br>
-<color_bright>Le Colisée des Tempêtes permet de recruter des Titans et des Colosses.
+﻿<color_default>Amélioration du Colisée des Nuages.<br><color_bright>Le Colisée des Tempêtes vous permet de recruter des Titans et des Colosses.

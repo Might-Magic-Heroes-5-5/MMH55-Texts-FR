@@ -1,1 +1,1 @@
-﻿Tire une flèche magique qui inflige des dégâts non élémentaires à la créature ennemie sélectionnée.
+﻿Inflige des dommages magiques à la créature ennemie ciblée.

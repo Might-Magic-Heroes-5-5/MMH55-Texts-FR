@@ -1,1 +1,1 @@
-﻿Enseigne le sort Bouclier des Arcanes au Héros, et augmente de +10 sa Puissance Magique lorsqu'il le lance.
+﻿Enseigne le sort Bouclier des Arcanes au Héros, et augmente de +4 sa Puissance Magique lorsqu'il le lance.

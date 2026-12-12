@@ -1,0 +1,1 @@
+﻿<body>Met en pause le minuteur du tour du joueur pendant qu'il est en combat.

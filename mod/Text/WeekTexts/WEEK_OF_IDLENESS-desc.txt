@@ -1,1 +1,1 @@
-﻿L'initiative de toutes les créatures des factions Havre, Sylve et Académie est réduite de 5% pendant les batailles.
+﻿Lors des combats, l'Initiative de toutes les créatures Havre, de l'Académie, de la Forteresse et de la Sylve est réduite de 20%.

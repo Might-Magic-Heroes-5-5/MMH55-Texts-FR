@@ -1,1 +1,1 @@
-﻿Révèle les zones de la carte dans un certain rayon des Yeux des Mages
+﻿Révèle certaines zones de la carte situées dans le périmètre d'un Oeil de Mage.

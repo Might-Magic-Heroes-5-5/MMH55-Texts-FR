@@ -1,1 +1,1 @@
-﻿Aguerri : L'Esprit du héros augmente de +1 tous les 7 niveaux et toute l'expérience gagnée après les batailles est augmentée de 2% par niveau du héros.
+﻿Augmente de 2% par Niveau du Héros ses gains d'Expérience après un combat.

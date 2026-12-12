@@ -1,1 +1,1 @@
-﻿Durée du sort : <value=duration> tours. Les dégâts sont modifiés de <value=enchant>%.
+﻿Augmente de <value=enchant>% les dommages infligés. Durée : <value=duration> tour(s).

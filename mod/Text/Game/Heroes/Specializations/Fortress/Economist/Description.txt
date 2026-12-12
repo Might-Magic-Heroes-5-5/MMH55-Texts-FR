@@ -1,1 +1,1 @@
-﻿Savant: Le héros débute avec +1 d'Esprit et apprend une compétence primaire aléatoire tous les 6 niveaux.
+﻿Augmente de 20% les chances de succès de Rune de Qualité, +1% par Niveau du Héros.

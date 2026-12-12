@@ -10,7 +10,7 @@
 	<Placement>
 		<Position>
 			<First>
-				<x>1</x>
+				<x>6</x>
 				<y>0</y>
 			</First>
 			<Second>true</Second>
@@ -25,7 +25,7 @@
 		</HorAllign>
 		<Size>
 			<First>
-				<x>39</x>
+				<x>30</x>
 				<y>16</y>
 			</First>
 			<Second>true</Second>

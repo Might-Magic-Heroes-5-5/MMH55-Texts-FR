@@ -1,2 +1,1 @@
-﻿+2 en Défense<br>
-+20% de Résistance à la Glace à son armée.
+﻿Augmente de +1 la Défense du porteur et accorde 25% de Résistance à la Glace à son armée.

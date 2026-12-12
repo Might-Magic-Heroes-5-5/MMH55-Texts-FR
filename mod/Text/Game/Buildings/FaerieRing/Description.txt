@@ -1,2 +1,1 @@
-﻿+1 de Chance
-+30 Mana
+﻿Augmente la Chance jusqu'au terme de la prochaine bataille.

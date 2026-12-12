@@ -1,1 +1,1 @@
-﻿Tous les Cris de Guerre coûtent 20 % de mana en moins.
+﻿Réduit de 20% le coût en Mana de tous les Cris de Guerre.

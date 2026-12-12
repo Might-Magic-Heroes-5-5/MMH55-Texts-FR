@@ -1,1 +1,1 @@
-﻿Invoque un poing magique qui inflige des dégâts physiques non élémentaires à la créature ennemie ciblée. Ce sort ignore la Résistance Magique, la protection et l'immunité contre la magie.
+﻿Inflige des dommages physiques non-élémentaires à la créature ennemie ciblée. Ce sort n'est donc pas affecté par la Résistance à la Magie et les protections contre la Magie. L'Amplification augmente de 50% les dommages infligés, mais double le coût en Mana.

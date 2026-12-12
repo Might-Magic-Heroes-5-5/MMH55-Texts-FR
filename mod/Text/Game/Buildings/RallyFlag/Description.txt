@@ -1,3 +1,1 @@
-﻿+1 de Moral
-+1 de Chance
-+400 Points de Mouvement
+﻿Augmente le Moral et la Chance jusqu'au terme de la prochaine bataille et accorde des Points de Mouvement supplémentaires.

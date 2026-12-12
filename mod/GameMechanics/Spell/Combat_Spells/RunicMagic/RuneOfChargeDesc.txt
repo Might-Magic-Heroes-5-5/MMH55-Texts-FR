@@ -1,1 +1,1 @@
-﻿La vitesse de la créature augmente de 3 jusqu'à la fin du tour.
+﻿Augmente de 100% la Vitesse de la créature jusqu'à la fin du tour.

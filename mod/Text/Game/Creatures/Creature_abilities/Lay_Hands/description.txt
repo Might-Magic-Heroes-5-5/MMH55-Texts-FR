@@ -1,1 +1,1 @@
-﻿La créature peut soigner complètement une unité du groupe ami ciblé et dissiper les effets négatifs mais pas les sorts.
+﻿Cette créature peut complètement soigner une créature de l'unité alliée ciblée, dissiper les effets négatifs et les sorts de niveau 1.

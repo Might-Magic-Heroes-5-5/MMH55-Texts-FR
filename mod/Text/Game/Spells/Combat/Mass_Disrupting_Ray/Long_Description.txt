@@ -1,1 +1,1 @@
-﻿Détruit l'armure d'un groupe de pelotons ennemis, réduisant leur Défense et infligeant une petite quantité de dégâts magiques non élémentaires. Les dégâts sont égaux à 10 * Puissance Magique du lanceur. Des lancers consécutifs réduiront davantage la Défense, mais pas en dessous de zéro.
+﻿Endommage l'armure des créatures de l'unité ennemie ciblée, ce qui réduit leur Défense. Peut être lancé plusieurs fois sur la même unité, mais sa Défense ne peut pas devenir inférieure à 0. Affecte également les créatures situées à proximité de la cible.

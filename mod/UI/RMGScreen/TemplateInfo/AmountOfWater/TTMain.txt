@@ -1,1 +1,1 @@
-﻿If an island map is created, a larger map size is used than the template indication, otherwise the islands can become too small. 
+﻿Choisissez la taille de la surface de la carte occupée par de l'eau dans la liste

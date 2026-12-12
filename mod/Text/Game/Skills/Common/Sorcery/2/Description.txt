@@ -1,1 +1,1 @@
-﻿Augmente la vitesse de lancement de sorts de combat du Héros. Réduit de 24% l'intervalle entre deux lancements de sorts consécutifs. Les sorts de masse ne sont pas affectés.
+﻿Augmente la vitesse de lancement de sorts de combat du Héros. Réduit de 20% l'intervalle entre deux lancements de sorts consécutifs.

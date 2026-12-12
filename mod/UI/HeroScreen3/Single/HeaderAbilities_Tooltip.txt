@@ -1,1 +1,1 @@
-﻿Liste des Compétences et des Capacités que le héros a acquis au cours du jeu.
+﻿Liste de toutes les capacités que le Héros peut acquérir durant le jeu suivant ses compétences.

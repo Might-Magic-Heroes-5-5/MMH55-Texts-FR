@@ -1,29 +1,29 @@
 ﻿-------------------------------------------------------------------------------
-ADVANCED RMG DUEL MAP
+CARTE DUEL RMG AVANCÉE
 -------------------------------------------------------------------------------
 
-1.Visit one Abandoned Mine to receive a random stash of Artifacts.
-2.Visit one Witch Hut to receive a huge boost in experience.
-3.Walk back to your town to make sure you learned all spells, buy all troops and don't forget the war machines!
-4.Proceed to the middle zone to beat your opponent, your opponent should agree to fight on the random generated terrain type.
+1. Visitez une Mine Abandonnée pour recevoir un butin aléatoire d'artefacts.
+2. Visitez une Hutte de Sorcière pour obtenir un important gain d'expérience.
+3. Retournez dans votre ville pour apprendre tous les sorts, recruter toutes les troupes et n'oubliez pas les machines de guerre !
+4. Rendez-vous ensuite dans la zone centrale pour affronter votre adversaire. Celui-ci devrait accepter le combat sur le type de terrain généré aléatoirement.
 
 -------------------------------------------------------------------------------
-RULES
+RÈGLES
 -------------------------------------------------------------------------------
 
--If your hero dies you lose the game, you cannot hire another one.
--To prevent players stalling the game, towns will be destroyed on day 8, after that you have a maximum of 7 days left to kill your enemy.
--Redwood Observatories on this map can restore your mana, other temporary boosters are not usable.
--The battle sites on this map are too dangerous on default setting and visiting them will cause you to lose.
+- Si votre héros meurt, vous perdez la partie. Vous ne pouvez pas en recruter un autre.
+- Pour éviter que les joueurs ne trainent en longueur, les villes sont détruites au jour 8. Vous disposez ensuite d'un maximum de 7 jours pour éliminer votre adversaire.
+- Les Observatoires de Séquoia de cette carte peuvent restaurer votre Mana. Les autres bonus temporaires ne sont pas utilisables.
+- Les sites de bataille de cette carte sont trop dangereux en réglage par défaut : les visiter vous fera perdre la partie.
 
 -------------------------------------------------------------------------------
-BALANCE INFO
+INFORMATIONS D'ÉQUILIBRAGE
 -------------------------------------------------------------------------------
 
--Town dwellings have some extra growth if a special faction building exists and dungeon tier1-3 has more growth to replace recruitment/ritual pit.
--Heroes with creature growth or dragonblood specializations will receive an extra stack of these creatures.
--Heroes with logistics specializations receive an extra stack of elementals.
--Necropolis heroes get an extra stack of skeletons, ghosts or wights depending on class.
--Wizards receive +4 Attack and +4 Defense, but cannot use the Arcane Forge.
--Avengers and Rôdeurs receive an extra stack of Blade Dancers, but the Avengers Guild cannot be used.
--The army size, artifacts and experience are user-configurable settings in data/MMH55-settings.pak, if desired the game can be changed in a run for the battle sites, reducing the artifact stash and the neutral guards.
+- Les bâtiments de recrutement des villes bénéficient d'une croissance supplémentaire si un bâtiment de faction spécial est présent. Les unités de niveau 1 à 3 du Donjon ont une croissance accrue pour compenser l'absence de fosse de recrutement/rituel.
+- Les héros possédant une spécialisation de croissance de créatures ou de sang de dragon reçoivent une unité supplémentaire de ces créatures.
+- Les héros spécialisés en Logistique reçoivent une unité supplémentaire d'élémentaires.
+- Les héros de Nécropole reçoivent une unité supplémentaire de Squelettes, de Fantômes ou de Spectres selon leur classe.
+- Les Magiciens reçoivent +4 Attaque et +4 Défense, mais ne peuvent pas utiliser la Forge des Arcanes.
+- Les Vengeurs et les Rôdeurs reçoivent une unité supplémentaire de Danse-Lames, mais la Guilde des Vengeurs ne peut pas être utilisée.
+- La taille des armées, les artefacts et l'expérience sont configurables dans data/MMH55-settings.pak. Si vous le souhaitez, la partie peut être transformée en course aux sites de bataille, en réduisant le butin d'artefacts et les gardes neutres.

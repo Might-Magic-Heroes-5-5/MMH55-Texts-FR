@@ -1,1 +1,1 @@
-﻿L'esprit se lie à la créature ciblée, si les créatures liées reçoivent des dégâts, le héros gagne du mana, se nourrissant de la souffrance de ces créatures.
+﻿Permet à un Nécromancien de lier son âme à celle de l'une des créatures se trouvant sur le champ de bataille. Tous les dommages infligés à cette créature feront gagner du Mana au Nécromancien se repaissant de sa souffrance.

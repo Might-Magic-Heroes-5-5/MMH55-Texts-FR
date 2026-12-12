@@ -1,2 +1,1 @@
-﻿+3 Puissance Magique<br>
-+3 Mana après chaque bataille
+﻿Augmente de +2 la Puissance Magique.

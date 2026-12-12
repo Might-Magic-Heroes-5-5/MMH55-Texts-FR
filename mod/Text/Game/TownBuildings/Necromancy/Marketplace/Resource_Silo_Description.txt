@@ -1,2 +1,1 @@
-﻿<color_default>Amélioration de la Place du Marché.<br>
-<color_bright>Le Silo à Ressources vous offre +1 Mercure supplémentaire chaque jour.
+﻿<color_default>Amélioration du Marché.<br><color_bright>Le Silo à Ressources vous fournit 1 unité de Mercure par jour.

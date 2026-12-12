@@ -1,1 +1,1 @@
-﻿Accorde 250 points de Mouvement supplémentaires au Héros pour chaque victoire remportée.
+﻿Accorde des points de Mouvement supplémentaires au Héros pour chaque victoire remportée sur la carte.

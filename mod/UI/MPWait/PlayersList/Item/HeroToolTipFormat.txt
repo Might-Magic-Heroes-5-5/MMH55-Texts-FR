@@ -1,1 +1,1 @@
-﻿<color=green>Nom: <value=heroname><color=white><br><value=herospecialisation>
+﻿Héros de départ : <value=heroname>, <value=herospecialisation>

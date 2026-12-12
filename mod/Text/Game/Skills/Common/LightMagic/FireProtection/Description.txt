@@ -1,1 +1,1 @@
-﻿Le héros gagne +4  de Défense et toutes les créatures qu'il contrôle ne reçoivent que 50% des dégâts de tous les sorts de feu. Elles sont également immunisées contre les effets de dégâts d'armure de la capacité Maître du feu.
+﻿Diminue de 50% les dommages infligés par tous les sorts de Feu aux créatures de l'armée du Héros et les immunise contre l'effet de réduction de Défense de la capacité Maître du Feu.

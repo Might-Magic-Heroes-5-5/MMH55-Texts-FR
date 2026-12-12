@@ -1,1 +1,1 @@
-﻿Inflige des dégâts sacrés à tous les morts-vivants et créatures infernales sur le champ de bataille. Les orques sont également affectés en raison de leur sang démoniaque.
+﻿Inflige des dommages de Lumière à tous les Non-Morts et à tous les Démons présents sur le champ de bataille. Les Orcs sont également affectés à cause de leur sang de Démon.

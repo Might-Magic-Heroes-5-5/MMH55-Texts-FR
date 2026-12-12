@@ -1,1 +1,1 @@
-﻿Cette créature peut faire appel à la Foudre afin d'infliger des dommages magiques à une cible égaux à 40 *la taille du peloton. Peut être utilisé comme attaque à distance même lorsque le peloton est engagé en mêlée.
+﻿Cette créature peut faire appel à la Foudre afin d'infliger des dommages magiques à une cible. Utilisable pour attaquer à distance, même lorsques les attaques tirées sont impossibles, mais inflige alors moins de dommages. (Capacité activable)

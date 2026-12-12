@@ -1,1 +1,1 @@
-﻿Fournit +300 points de navigation à tous les héros du joueur qui le contrôle.
+﻿Augmente le nombre de Points de Mouvement en mer de tous les Héros du joueur qui le contrôle.

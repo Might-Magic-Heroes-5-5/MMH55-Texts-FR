@@ -1,1 +1,1 @@
-﻿Inflige d'énormes dégâts de Terre à une unité ennemie ciblée.
+﻿Inflige des dommages de Terre à la créature ennemie ciblée. L'Amplification augmente de 50% les dommages infligés, mais double le coût en Mana.

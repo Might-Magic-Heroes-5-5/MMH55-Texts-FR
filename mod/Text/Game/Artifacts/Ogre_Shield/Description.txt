@@ -1,3 +1,1 @@
-﻿+7 en Défense<br>
--5% Initiative to friendly creatures<br><br><color_default>
-Initiative values are in practice not rounded up or down by % modifiers, so 10 initiative can result in 9.5 effective initiative in combat.
+﻿Augmente de +5 la Défense, mais réduit de 5% l'Initiative de toutes les créatures de l'armée du porteur.

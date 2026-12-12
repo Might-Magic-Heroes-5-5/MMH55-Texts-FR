@@ -1,1 +1,1 @@
-﻿Profil<hotkey=hero_biography>
+﻿Biographie<hotkey=hero_biography>

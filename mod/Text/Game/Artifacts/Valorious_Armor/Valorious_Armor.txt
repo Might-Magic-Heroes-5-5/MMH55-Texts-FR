@@ -1,3 +1,1 @@
-﻿+1 en Défense<br>
-+5 d'Esprit calculé pour tous les artefacts actifs<br><color_default>
-(Affecte tous les artefacts actifs sur ce héros donnant des ressources, des troupes ou ressuscitant des créatures)
+﻿Augmente de +1 la Défense et le Moral du porteur.

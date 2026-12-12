@@ -1,4 +1,1 @@
-﻿+1 Tir de Balliste<br>
-+1 Tir de Catapulte<br>
-+50% de Guérison par la Tente de Premiers Soins<br>
-+4 en Attaque aux créatures de tir à distance si le Chariot de Munitions est présent.
+﻿Augmente de +1 la Défense du porteur. Accorde un tir supplémentaire à la Baliste et à la Catapulte. Augmente de 100% les soins octroyés par la Tente de Premiers Soins. La Charrette de Munitions augmente de +4 l'Attaque des unités d'attaque à distance.

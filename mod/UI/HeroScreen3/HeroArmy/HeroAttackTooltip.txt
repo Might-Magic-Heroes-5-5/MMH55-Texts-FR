@@ -1,1 +1,1 @@
-﻿Augmente les dégâts physiques infligés par les troupes du héros en combat.
+﻿Augmente les dommages physiques infligés par les troupes du Héros au combat.

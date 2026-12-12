@@ -1,3 +1,1 @@
-﻿+2 en Attaque<br>
-+2 Mana après chaque bataille<br><br>
-Enseigne le sort <value=spell_name>.
+﻿Augmente de +1 la Puissance Magique du porteur et lui enseigne le sort <value=spell_name>.

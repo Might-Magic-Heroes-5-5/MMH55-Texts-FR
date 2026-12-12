@@ -1,1 +1,1 @@
-﻿Les artefacts de vos héros, qu'ils soient portés ou en réserve. Les artefacts augmentent les attributs des héros ou leur confèrent des capacités spéciales. Ici, vous pouvez échanger des artefacts entre les héros.
+﻿Cette fenêtre affiche les renseignements concernant l'ensemble des artéfacts du Héros (portés et en réserve). Les artéfacts peuvent augmenter les attributs du Héros ou leur conférer des capacités spéciales. Vous pouvez échanger les artéfacts entre deux Héros.

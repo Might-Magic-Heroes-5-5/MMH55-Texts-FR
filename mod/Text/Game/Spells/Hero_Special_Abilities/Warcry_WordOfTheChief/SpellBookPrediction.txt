@@ -1,1 +1,1 @@
-﻿Augmente de <value=army_rp> points la Rage de l'armée du Héros.
+﻿Augmente l'Initiative de la créature ciblée et lui fait gagner <value=target_rp> points de Rage.<br>Augmente de <value=army_rp> points la Rage de l'armée du Héros.

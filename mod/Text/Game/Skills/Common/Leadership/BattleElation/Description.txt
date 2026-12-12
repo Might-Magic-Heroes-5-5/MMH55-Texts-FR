@@ -1,1 +1,1 @@
-﻿Chaque fois qu'un effet de Moral affecte une créature de l'armée du héros, cette dernière gagne 50 points de Rage.
+﻿Chaque fois qu'un effet de Moral affecte une créature de l'armée du Héros, cette dernière gagne 50 points de Rage.

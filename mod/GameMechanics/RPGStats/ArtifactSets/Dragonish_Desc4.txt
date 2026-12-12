@@ -1,1 +1,1 @@
-﻿Ajoute +1 à toutes les caractéristiques du héros et confère un bonus de +5 en Attaque et en Défense à toutes les créatures de niveau 7 de l'armée du héros. Augmente également leurs Points de Vie de +20.
+﻿Augmente de +1 toutes les caractéristiques du porteur. Augmente de +5 l'Attaque et la Défense et de +20 la Santé des créatures de rang 7 de l'armée du porteur.

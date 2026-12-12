@@ -1,1 +1,1 @@
-﻿Double le mana maximum du héros une fois par semaine.
+﻿Double la réserve de Mana d'un Héros. Utilisable une seule fois par semaine.

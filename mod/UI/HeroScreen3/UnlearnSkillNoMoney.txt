@@ -1,1 +1,1 @@
-﻿Désolé, mais je vois que vous n'avez pas <value=price> Pièces d'Or pour effacer <value=skill_name> de votre mémoire !
+﻿Désolé, mais tu ne possèdes pas les <value=price> Pièces d'Or nécessaires pour oublier <value=skill_name> !

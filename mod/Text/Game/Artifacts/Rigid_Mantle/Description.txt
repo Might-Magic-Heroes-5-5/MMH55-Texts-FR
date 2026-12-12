@@ -1,1 +1,1 @@
-﻿Réduit de 40% les dégâts infligés par les sorts de Terre ennemis.
+﻿Réduit de 50% les dommages infligés par les sorts de Terre ennemis.

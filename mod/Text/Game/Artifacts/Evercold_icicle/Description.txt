@@ -1,3 +1,1 @@
-﻿+15% de Dégât aux sorts de Glace lancés par le porteur<br>
-+2 Mana par jour si équipé sans interruption<br><color_default>
-L’augmentation des dégâts affecte Trait de Glace, Cercle d'Hiver et Froid Glacial.
+﻿Augmente de 50% l'efficacité des sorts de Glace lancés par le porteur.

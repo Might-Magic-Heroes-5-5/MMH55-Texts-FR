@@ -1,1 +1,1 @@
-﻿Les dégâts des sorts d'air sont augmentés de 10% pendant les combats. Le nombre d'élémentaires d'air invoqués augmente de 50%.
+﻿Lors des combats, les dommages infligés par la Magie de l'Air sont augmentés de 50%. Le nombre d'Elémentaires d'Air invoqués est augmenté de 50%.

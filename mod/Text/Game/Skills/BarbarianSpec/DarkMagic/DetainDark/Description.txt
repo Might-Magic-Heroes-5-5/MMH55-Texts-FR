@@ -1,1 +1,1 @@
-﻿L'Esprit du héros est augmenté de +2 et si quelqu'un lance un sort de Magie des Ténèbres, son prochain tour est retardé de 15 % plus longtemps que la normale.
+﻿Lorsqu'un ennemi lance un sort de l'Ecole des Ténèbres, il perd 25% d'Initiative supplémentaires.

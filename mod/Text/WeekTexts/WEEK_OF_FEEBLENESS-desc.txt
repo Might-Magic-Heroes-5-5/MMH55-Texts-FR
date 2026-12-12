@@ -1,1 +1,1 @@
-﻿La défense de toutes les créatures des factions Havre, Sylve et Academie est réduite de 10% pendant les batailles.
+﻿Lors des combats, la Défense de toutes les créatures du Havre, de l'Académie, de la Forteresse et de la Sylve est réduite de 20%.

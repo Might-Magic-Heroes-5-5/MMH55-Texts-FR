@@ -1,1 +1,1 @@
-﻿<h0><color_header><outline><left><value=time>
+﻿<h0><color_header><outline><center><value=time>

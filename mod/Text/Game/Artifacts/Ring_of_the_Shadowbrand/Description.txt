@@ -1,2 +1,1 @@
-﻿-2 de Chance aux créatures ennemies<br><br><color_default>
-Cette anneau porte le blason du Clan Sombre-Marque.
+﻿Augmente de +1 toutes les Caractéristiques du porteur.

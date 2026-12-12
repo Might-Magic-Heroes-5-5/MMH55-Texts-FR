@@ -1,1 +1,1 @@
-﻿Le héros retrouve tout son mana au prix de points de mouvement. Selon la maîtrise de la Sorcellerie, le héros perdra 14, 12 ou 10 points de mouvement pour chaque point de mana récupéré. Cette capacité ne peut être utilisée que si le héros n'a pas perdu de points de mouvement.
+﻿Permet au Héros de récupérer la totalité de son Mana en passant la journée à effectuer un rituel complexe. Ne peut être utilisé qu'en début de journée.

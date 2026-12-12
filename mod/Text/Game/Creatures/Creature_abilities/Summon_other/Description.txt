@@ -1,1 +1,1 @@
-﻿Cette créature est capable de téléporter une autre créature se trouvant dans un rayon de sept cases, vers une case qui lui est adjacente, et ce quel que soit le camp de la créature. (Capacité activable)
+﻿Cette créature est capable de déplacer une autre créature se trouvant dans son rayon de déplacement, vers une case adjacente, et ce quel que soit le camp de la créature. (Capacité activable)

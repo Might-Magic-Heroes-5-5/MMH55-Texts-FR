@@ -1,1 +1,1 @@
-﻿Accorde une capacité supplémentaire de +40% de Résistance Magique à toutes les créatures de l'armée du Héros.
+﻿Augmente de 40% la Résistance à la Magie des créatures de l'armée du porteur.

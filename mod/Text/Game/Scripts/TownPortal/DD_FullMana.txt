@@ -1,1 +1,1 @@
-﻿<color=red>Le niveau de mana du héros est à son maximum
+﻿<color=red>Le niveau de mana du Héros est à son maximum

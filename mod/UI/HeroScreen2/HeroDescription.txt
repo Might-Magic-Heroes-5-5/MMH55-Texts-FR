@@ -1,1 +1,1 @@
-﻿<value=HeroClass><br>Niveau <value=HeroLevel><br><br>Expérience :
+﻿<value=HeroClass><br>Level <value=HeroLevel><br><br>Experience:

@@ -1,1 +1,1 @@
-﻿Les dommages infligés par les unités du Héros lors d'une riposte sont augmentés de 25%.
+﻿Permet au Chevalier d'améliorer chaque semaine un nombre limité de troupes humaines au rang supérieur. Utilisable uniquement dans les Cités Havre disposant d'un Terrain d'Entraînement. Réduit de 30% le coût d'entraînement. Augmente de 20% les dommages infligés par les créatures de l'armée du Chevalier lors d'une riposte.

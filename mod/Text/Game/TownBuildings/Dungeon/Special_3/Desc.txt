@@ -1,2 +1,1 @@
-﻿
-Sacrifice creatures to increase growth for Blood Maidens and Minotaurs. Thresholds for getting +1 growth are 30HP, 90HP, 270HP, 810HP, 2430HP, 7290HP, 21870HP... (for Minotaurs starting at 90HP).
+﻿Le sacrifice de créatures dans cette Fosse permet d'augmenter la production hebdomadaire de Vierges Sanglantes et de Minotaures (et de leurs améliorations).

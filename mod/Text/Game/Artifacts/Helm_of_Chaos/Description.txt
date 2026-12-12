@@ -1,2 +1,1 @@
-﻿+2 en Défense<br>
-+2 d'Esprit
+﻿Augmente de +3 l'Esprit du porteur, mais réduit de -1 sa Défense.

@@ -1,0 +1,1 @@
+﻿Dommages Magiques : <value=damage>, gèle la cible pour <value=enchant> tour(s).

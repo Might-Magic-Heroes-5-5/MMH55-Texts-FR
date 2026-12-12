@@ -1,0 +1,1 @@
+﻿Retire tout enchantement précédemment appliqué sur les attaques du Héros adverse.

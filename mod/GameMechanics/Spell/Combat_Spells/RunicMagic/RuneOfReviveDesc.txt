@@ -1,1 +1,1 @@
-﻿Ressuscite 30% des créatures tuées du peloton.
+﻿Ressuscite 40% des créatures décédées de l'unitée ciblée.

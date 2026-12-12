@@ -1,1 +1,1 @@
-﻿Augmente la Défense de l'unité amie sélectionnée. La Puissance Magique détermine la durée de l'effet.
+﻿Augmente la Défense de l'unité alliée ciblée pendant une durée déterminée par la Puissance Magique du lanceur. Ce sort a un effet de masse.

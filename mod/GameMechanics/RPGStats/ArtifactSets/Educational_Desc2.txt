@@ -1,1 +1,1 @@
-﻿Augmente la quantité d'Expérience gagnée par le Héros de +15%.
+﻿Augmente de 15% les gains d'Expérience du porteur.

@@ -1,3 +1,1 @@
-﻿+2 Puissance Magique<br>
-+4 Puissance Magique lors du lancement d'Invocation d'Élémentaires<br><color_default>
-Octroie le sort d'invocation d'élémentaires s'il n'a pas déjà été appris.
+﻿Enseigne le sort Invocation d'Elémentaires. Augmente de +4 la Puissance Magique du porteur lorsqu'il lance ce sort.

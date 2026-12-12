@@ -1,1 +1,1 @@
-﻿Gèle la cible, lui infligeant immédiatement des dégâts de Glace et la rendant beaucoup plus vulnérable aux dégâts physiques pendant un certain temps en raison des engelures.<br><color_default>La chance n'a aucun effet sur ce sort.
+﻿Gèle la cible, lui inflige des dommages de Glace, puis des dommages sur plusieurs tours. L'Amplification augmente de 50% les dommages infligés, mais double le coût en Mana.

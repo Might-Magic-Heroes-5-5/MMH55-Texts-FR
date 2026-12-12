@@ -1,1 +1,1 @@
-﻿La défense de toutes les créatures des factions Nécropole, Inferno et Donjon est réduite de 10% pendant les combats.
+﻿Lors des combats, la Défense de toutes les créatures de l'Inferno, du Donjon, du Bastion et de la Nécropole est réduite de 20%.

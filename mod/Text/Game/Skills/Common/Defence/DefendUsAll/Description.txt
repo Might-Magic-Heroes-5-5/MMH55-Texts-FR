@@ -1,1 +1,1 @@
-﻿Augmente de +2 la Défense du Héros, et à partir du niveau 10, un Guerrier, Vétéran ou Belliciste rejoindra l'armée du Héros chaque jour, à condition qu'un peloton de ces créatures soit déjà présente dans son armée.
+﻿Augmente de +2 la Défense du Héros et lui accorde la capacité d'obtenir, une seule fois, des renforts de Gobelins. Le nombre de Gobelins dépend du numéro de la semaine en cours.

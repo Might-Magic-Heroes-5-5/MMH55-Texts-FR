@@ -1,1 +1,1 @@
-﻿Pour toutes les unités amies situées sur des tuiles adjacentes à la créature, la résistance magique augmente de 24 %
+﻿Cette créature augmente de 30% sa Résistance à la Magie, ainsi que celle de toutes les unités alliées situées sur les cases adjacentes.

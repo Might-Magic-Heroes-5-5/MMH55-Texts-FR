@@ -1,1 +1,1 @@
-﻿Les dégâts des sorts de terre sont augmentés de 10% pendant les combats. Le nombre d'élémentaires de terre invoqués augmente de 50%.
+﻿Lors des combats, les dommages infligés par la Magie de la Terre sont augmentés de 50%. Le nombre d'Elémentaires de Terre invoqués est augmenté de 50%.

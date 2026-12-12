@@ -1,1 +1,1 @@
-﻿<creatures_count><center><value=count>
+﻿<creatures_count><value=count>

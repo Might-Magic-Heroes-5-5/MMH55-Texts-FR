@@ -1,386 +1,266 @@
-﻿<credits_body><credits_body><credits_body><credits_h1>C R E D I T S
-<credits_body>
-<credits_body>
-<credits_h1>Might & Magic: Heroes 5.5
-<credits_body>
-<credits_body>
-<credits_h2>Lead Designer, Programming, Skill System, Artifacts, ARMG, Adventure Map, Campaigns
-<credits_body>
-<credits_body>Magnomagus
-<credits_body>
-<credits_h2>Lead Reverse Engineering, Reference Manual, Programming, Social Media
-<credits_body>
-<credits_body>dredknight
-<credits_body>
-<credits_h2>Skillwheel, Creaturepedia, Mixed Neutrals in Campaign, UI Improvements
-<credits_body>
-<credits_body>theGryphon
-<credits_body>
-<credits_h2>Additional Reverse Engineering
-<credits_body>
-<credits_body>Marko aka 'The way back..'
-<credits_body>Deflaktor
-<credits_body>Magnomagus
-<credits_body>
-<credits_h2>AI Programming
-<credits_body>
-<credits_body>Quantomas
-<credits_body>
-<credits_h2>Mapmixer Utility
-<credits_body>
-<credits_body>theGryphon, cichy
-<credits_body>
-<credits_h2>LUA Library
-<credits_body>
-<credits_body>RedHeavenHero
-<credits_body>
-<credits_h2>Additional Models and Textures
-<credits_body>
-<credits_body>Zobr
-<credits_body>Manulli
-<credits_body>Zahar
-<credits_body>Narron
-<credits_body>
-<credits_h2>NCF Compatibility
-<credits_body>
-<credits_body>dredknight
-<credits_body>Psatkha
-<credits_body>
-<credits_h2>UHM Compatibility
-<credits_body>
-<credits_body>Gryw
-<credits_body>
-<credits_h2>Inspirational Scripts
-<credits_body>
-<credits_body>PvP
-<credits_body>Prome7eus
-<credits_body>
-<credits_h2>Additional Text
-<credits_body>
-<credits_body>Krisys
-<credits_body>
-<credits_h2>Additional Interface Textures
-<credits_body>
-<credits_body>Cepheus
-<credits_body>
-<credits_h2>New Logo
-<credits_body>
-<credits_body>forestsnownikita
-<credits_body>
-<credits_h2>Duel Mode
-<credits_body>
-<credits_body>Skeggy
-<credits_body>
-<credits_h2>Translations
-<credits_body>
-<credits_body>Deintegro
-<credits_body>KjeraD
-<credits_body>Cohopx
-<credits_body>Uraabk
-<credits_body>Serega
-<credits_body>zepPeh
-<credits_body>Devr
-<credits_body>Antalyan
-<credits_body>dabuthegreat
-<credits_body>Mathieu Couespel
-<credits_body>Mircu
-<credits_body>Mario
-<credits_body>Evine
-<credits_body>Ak00129
-<credits_body>
-<credits_h2>Ladder Website
-<credits_body>
-<credits_body>Bulya
-<credits_body>Frogo
-<credits_body>
-<credits_h2>Special Thanks
-<credits_body>
-<credits_body>Gendbend
-<credits_body>Kalich
-<credits_body>R33VS
-<credits_body>Maxik
-<credits_body>Engels
-<credits_body>xuxo
-<credits_body>Gidoza
-<credits_body>Sfidanza
-<credits_body>CrazyPill
-<credits_body>BAD
-<credits_body>Indral
-<credits_body>Kronos1000
-<credits_body>Alexoff
-<credits_body>Belisarius
-<credits_body>Alcibiades
-<credits_body>fiur
-<credits_body>
-<credits_body>
-<credits_body>
-<credits_body>
-<credits_body>
-<credits_body>
-<credits_body>
-<credits_h1>Tribes of the East
+﻿<credits_h1>C R E D I T S
 <credits_body>
 <credits_body>
 <credits_h1>Ubisoft
 <credits_body>
 <credits_h1>Publishing
-<credits_h2>CEO
+<credits_h2>PDG
 <credits_body>Yves Guillemot
 <credits_body>
-<credits_h2>International Production Director
+<credits_h2>Directrice de production internationale
 <credits_body>Christine Burgess-Quemard
 <credits_body>
-<credits_h2>International Content Director
+<credits_h2>Directeur de contenu international
 <credits_body>Serge Hascoet
 <credits_body>
-<credits_h2>EMEA Director
+<credits_h2>Directeur EMOA
 <credits_body>Alain Corre
 <credits_body>
-<credits_h2>US Director
+<credits_h2>Directeur USA
 <credits_body>Laurent Detoc
 <credits_body>
 <credits_body>
 <credits_body>
 <credits_h1>Production
-<credits_h2>Third party Manager
+<credits_h2>Responsables externes
 <credits_body>Bertrand Chaverot
 <credits_body>
-<credits_h2>Executive producer
+<credits_h2>Producteur exécutif
 <credits_body>Stéphane Decroix
 <credits_body>
-<credits_h2>Senior Producer
+<credits_h2>Producteur senior
 <credits_body>Fabrice Cambounet
 <credits_body>
-<credits_h2>Producer
+<credits_h2>Producteur
 <credits_body>Erwan Le Breton
 <credits_body>
-<credits_h2>Associate Producer
+<credits_h2>Producteur associé
 <credits_body>Thomas Le Grand
 <credits_body>
-<credits_h2>Business development
+<credits_h2>Développement commercial
 <credits_body>Fabrice Pierre-Elien
 <credits_body>
 <credits_body>
 <credits_body>
-<credits_h1>Might & Magic world development
+<credits_h1>Développement du monde de Might & Magic
 <credits_body>
-<credits_h2>World manager
+<credits_h2>Responsable monde
 <credits_body>Erwan le Breton
 <credits_body>
-<credits_h2>Lead Writer
+<credits_h2>Scénariste principal
 <credits_body>Jeffrey Spock
 <credits_body>
-<credits_h2>Additional Writing (scenario and dialogs)
+<credits_h2>Scénariste additionnel (scénario et dialogues)
 <credits_body>Kurt McCLung
 <credits_body>
-<credits_h2>World development
+<credits_h2>Développement monde
 <credits_body>Loïc Portnoé 
 <credits_body>Guillaume Ribe
 <credits_body>
-<credits_h2>World Artist
+<credits_h2>Artiste monde
 <credits_body>Olivier Ledroit
 <credits_body>Adrian Smith
 <credits_body>
-<credits_h2>Special Thanks
+<credits_h2>Remerciements spéciaux
 <credits_body>Richard Dansky
 <credits_body>
 <credits_h1>Marketing
-<credits_h2>Marketing game manager
+<credits_h2>Responsable marketing jeux
 <credits_body>Simon Vivien
 <credits_body>
-<credits_h2>Marketing coordinator
+<credits_h2>Coordinateur du marketing
 <credits_body>Guillaume de Butler
 <credits_body>
-<credits_h2>Marketing artist
+<credits_h2>Artiste marketing
 <credits_body>Flavie Journet
 <credits_body>Olivier Ammirati
 <credits_body>
-<credits_h2>EMEA Marketing Director
+<credits_h2>Directeur du marketing EMOA
 <credits_body>John Parkes
 <credits_body>
-<credits_h2>EMEA Group manager
+<credits_h2>Responsable du groupe EMOA
 <credits_body>Sébastien Courmont
 <credits_body>
-<credits_h2>EMEA Brand manager
+<credits_h2>Responsable de marque EMOA
 <credits_body>Olivier Blin
 <credits_body>
-<credits_h2>EMEA Marketing assistant
+<credits_h2>Assistant marketing EMOA
 <credits_body>Alexis de Becque
 <credits_body>
-<credits_h2>US VP Marketing
+<credits_h2>Vice-président marketing USA
 <credits_body>Tony Kee
 <credits_body>
-<credits_h2>US Marketing Director
+<credits_h2>Directrice du marketing USA
 <credits_body>Hélène Juguet
 <credits_body>
-<credits_h2>US Group Manager
+<credits_h2>Responsable du groupe USA
 <credits_body>Karen Conroe
 <credits_body>
-<credits_h2>US Senior Brand manager
+<credits_h2>Responsable de marque senior USA
 <credits_body>Tena Lawry
 <credits_body>
-<credits_h2>US Brand manager
+<credits_h2>Responsables de marque USA
 <credits_body>Nate Mordo
 <credits_body>
-<credits_h2>EMEA Group PR Manager
+<credits_h2>Responsable RP groupe EMOA
 <credits_body>Stéphane Vallet
 <credits_body>
-<credits_h2>EMEA PR specialist
+<credits_h2>Spécialiste RP EMOA
 <credits_body>Tiphaine Locqueneux
 <credits_body>
-<credits_h2>US PR manager
+<credits_h2>Responsable RP USA
 <credits_body>Cindy Lum
 <credits_body>
-<credits_h2>Germany Brand manager
+<credits_h2>Responsable de marque Allemagne
 <credits_body>Michael Thielmann
 <credits_body>
-<credits_h2>UK Brand manager
+<credits_h2>Responsable de marque Royaume-Uni
 <credits_body>Phil Brannelly
 <credits_body>
-<credits_h2>France Brand manager
+<credits_h2>Responsable de marque France
 <credits_body>Benoit Fouillet
 <credits_body>
-<credits_h2>Scandinavia Brand manager
+<credits_h2>Responsable de marque Scandinavie
 <credits_body>Jesper Lund
 <credits_body>
-<credits_h2>Italy Brand manager
+<credits_h2>Responsable de marque Italie
 <credits_body>Stefano Rigattieri
 <credits_body>
-<credits_h2>Spain Brand manager
+<credits_h2>Responsable de marque Espagne
 <credits_body>Antonio Alonso
 <credits_body>
-<credits_h2>Holland Brand manager
+<credits_h2>Responsable de marque Hollande
 <credits_body>Michiel Verheijdt
 <credits_body>
-<credits_h2>Belgium Brand manager
+<credits_h2>Responsable de marque Belgique
 <credits_body>Xander Valkiers
 <credits_body>
-<credits_h2>Australia / New Zealand Brand manager
+<credits_h2>Responsable de marque Australie / Nouvelle Zélande
 <credits_body>Jemesie Christo
 <credits_body>
-<credits_h2>Swiss Brand manager
+<credits_h2>Responsable de marque Suisse
 <credits_body>Cédrick Crauzaz
 <credits_body>
-<credits_h2>Export Brand managers
+<credits_h2>Responsable de marque export
 <credits_body>Rebecca Molloy
 <credits_body>Rose-Marie David
 <credits_body>
 <credits_body>
 <credits_body>
 <credits_h1>Online
-<credits_h2>EMEA Digital and Relationship Marketing group manager
+<credits_h2>Responsable marketing du groupe online et parteniariats EMEA 
 <credits_body>Ian Chambers
 <credits_body>
-<credits_h2>Online marketing manager
+<credits_h2>Responsable marketing online
 <credits_body>Francisco de la Guardia
 <credits_body>
-<credits_h2>Online Services
+<credits_h2>Services online
 <credits_body>Yves Jacquier
 <credits_body>Frank Zhang
 <credits_body>Sebastien Hinse
 <credits_body>Mike Chih Chiang Chao
 <credits_body>
-<credits_h2>Online Technology Group Director
+<credits_h2>Directeur de technologie online du groupe
 <credits_body>Olivier Chappe
 <credits_body>
-<credits_h2>Game Service Lead
+<credits_h2>Chef du service jeu
 <credits_body>Sylvain Breton
 <credits_body>
-<credits_h2>Game Service
+<credits_h2>Service jeu
 <credits_body>François Rochette
 <credits_body>Daniel Caune
 <credits_body>Eric Bertrand
 <credits_body>
 <credits_body>
 <credits_body>
-<credits_h1>Legal & Accounting
-<credits_h2>Legal department manager
+<credits_h1>Légal & Comptabilité
+<credits_body>Responsable du département légal
 <credits_body>Cécile Russeil
 <credits_body>
-<credits_h2>Legal counselors
+<credits_h2>Conseillers législation
 <credits_body>Marie-Anne Boutet
 <credits_body>Mylène Joret-Bohe
 <credits_body>
-<credits_h2>Cost control
+<credits_h2>Contrôle du coût
 <credits_body>Asmaa Rouissi
 <credits_body>Béatrice Pagot
 <credits_body>
 <credits_body>
-<credits_h1>Manufacturing
-<credits_h2>EMEA Manufacturing manager
+<credits_h1>Fabrication
+<credits_h2>Responsable fabrication EMOA
 <credits_body>Josiane Valverde
 <credits_body>
-<credits_h2>EMEA Planning & POS manager
+<credits_h2>Planification EMOA & Responsable PDV
 <credits_body>Cynthia Rouilly
 <credits_body>
-<credits_h2>EMEA Logistics manager
+<credits_h2>Responsable logistique EMOA
 <credits_body>Angélique De Maio
 <credits_body>
-<credits_h2>EMEA Planning coordinator
+<credits_h2>Coordination de planning EMOA
 <credits_body>Corentin François
 <credits_body>
-<credits_h2>EMEA Manufacturing assistant
+<credits_h2>Assistant fabrication EMOA
 <credits_body>Laurent Gaudy
 <credits_body>
-<credits_h2>US Production manager
+<credits_h2>Responsable de production USA
 <credits_body>Josh Ostrander
 <credits_body>
-<credits_h2>US Production coordinator
+<credits_h2>Coordinatrice de production USA
 <credits_body>Alison Slavin
 <credits_body>
-<credits_h2>US Manager, manufacturing
+<credits_h2>Responsable fabrication USA
 <credits_body>Tony Silveira
 <credits_body>
-<credits_h2>US Manager, logistics
+<credits_h2>Responsable logistique USA
 <credits_body>Toni Alves
 <credits_body>
-<credits_h2>US VP, operations
+<credits_h2>Vice-président opérations USA
 <credits_body>Rich Kubiszewski
 <credits_body>
-<credits_h2>IS manager
+<credits_h2>Responsable IS
 <credits_body>Benoit Mauret-Bouy
 <credits_body>
 <credits_body>
 <credits_body>
-<credits_h1>Music
-<credits_h2>Music supervisor
+<credits_h1>Musique
+<credits_h2>Supervision de la musique
 <credits_body>Sylvain Brunet
 <credits_body>
 <credits_body> 
-<credits_h2>Original score
+<credits_h2>Musique originale
 <credits_body>Rob King
 <credits_body>Paul Romero
 <credits_body>
 <credits_body>
 <credits_body>
-<credits_h2>Sound & voices
-<credits_h2>Creative studio manager
+<credits_h1>Sons & Voix
+<credits_h2>Responsable studio
 <credits_body>Karen Vernimmen
 <credits_body>
-<credits_h2>Project manager
+<credits_h2>Responsable de projet
 <credits_body>Anne Langourieux
 <credits_body>
-<credits_h2>Sound Engineers
+<credits_h2>Ingénieurs du son
 <credits_body>Martin Dutasta
 <credits_body>Franck Rubio
 <credits_body>Blandine Roussel
 <credits_body>Theophile Josso
 <credits_body>
 <credits_body>
-<credits_h2>English Voice Artistic direction
+<credits_h2>Direction artistique des voix anglaises
 <credits_body>Rob King
 <credits_body>
-<credits_h2>Sound Recordist & Dialogue editor
+<credits_h2>Enregistrement et édition des dialogues
 <credits_body>Rob King
 <credits_body>
-<credits_h2>English Voice Casting
+<credits_h2>Casting des voix anglaises
 <credits_body>Rob King & Chris Borders
 <credits_body>
 <credits_body> 
-<credits_h2>Dialogue Director
+<credits_h2>Directeur des dialogues
 <credits_body>Rob King
 <credits_body>
-<credits_h2>English voice actors
+<credits_h2>Acteurs pour les voix anglaises
 <credits_body>Anna Graves
 <credits_body>April Stewart
 <credits_body>Bob Joles
@@ -402,36 +282,36 @@
 <credits_body>Wendee Lee
 <credits_body>
 <credits_body>
-<credits_h1>Localization
-<credits_h2>Localization studio manager
+<credits_h2>Localisation
+<credits_h2>Responsable du studio de localisation
 <credits_body>Coralie Martin
 <credits_body>
-<credits_h2>Localization group manager
+<credits_h2>Chef de groupe localisation
 <credits_body>Anne Perreau
 <credits_body>
-<credits_h2>Localization managers
+<credits_h2>Responsables localisation
 <credits_body>Loïc Jacolin
 <credits_body>Laure Bouffard
 <credits_body>
-<credits_h2>- French localization -
-<credits_body>Translation and tests
+<credits_h2>- Localisation française -
+<credits_h2>Localisation et tests
 <credits_body>Words of Magic
 <credits_body>
-<credits_h2>Voice Project Manager
+<credits_h2>Gestion enregistrement des voix
 <credits_body>Laurent Rigal
 <credits_body>
-<credits_h2>Sound Engineers
+<credits_h2>Ingénieurs du son
 <credits_body>Frederic Devanlay 
 <credits_body>Eric Donnart
 <credits_body>Frédéric Commeault
 <credits_body>
-<credits_h2>Recorded at:
+<credits_body>Enregistré à :
 <credits_body>Big Wheels
 <credits_body>
-<credits_h2>Actors’ direction
+<credits_h2>Direction artistique
 <credits_body>Thierry Kazazian
 <credits_body>
-<credits_h2>Actors
+<credits_h2>Acteurs
 <credits_body>Sylvain Lemarié
 <credits_body>Serge Thiriet
 <credits_body>Thierry Kazazian
@@ -454,13 +334,13 @@
 <credits_body>Nathalie Duong
 <credits_body>Christian Pelissier
 <credits_body>
-<credits_h2>- Italian localization -
+<credits_h2>- Localisation italienne -
 <credits_body>Orange Studio
 <credits_body>
-<credits_h2>Project management
+<credits_h2>Gestion de projet
 <credits_body>Gabriele Vegetti
 <credits_body>
-<credits_h2>Translation
+<credits_h2>Traduction
 <credits_body>Alessandro 'Pitone' Seccafieno
 <credits_body>Antonio Vaccarino
 <credits_body>
@@ -468,18 +348,18 @@
 <credits_body>Antonio Vaccarino
 <credits_body>Gian Maria Battistini
 <credits_body>
-<credits_h2>- German localization -
+<credits_h2>- Localisation allemande -
 <credits_body>Ubisoft GmbH
 <credits_body>
-<credits_h2>Project management
+<credits_h2>Gestion de projet
 <credits_body>Dieter Pfeil
 <credits_body>Stefan Dinger
 <credits_body>
-<credits_h2>Actor’s direction
+<credits_h2>Direction artistique
 <credits_body>Dieter Pfeil
 <credits_body>Anna van Tetterode
 <credits_body>
-<credits_h2>Actors
+<credits_h2>Acteurs
 <credits_body>Anja Niederfahrenhorst
 <credits_body>Caroline Keufen
 <credits_body>Christina Harz
@@ -508,36 +388,36 @@
 <credits_body>Volker Niederfahrenhorst
 <credits_body>Volker Wolf
 <credits_body>
-<credits_h2>Translation
+<credits_h2>Traduction
 <credits_body>Christian ’Jolly Joker’ Jentzsch
 <credits_body>
 <credits_h2>Tests
 <credits_body>Christian ’Jolly Joker’ Jentzsch
 <credits_body>
-<credits_h2>- Spanish localization -
+<credits_h2>- Localisation espagnole -
 <credits_body>Betafix Services
 <credits_body>
-<credits_h2>Project management
+<credits_h2>Gestion de projet
 <credits_body>Nancy Niddam
 <credits_body>
-<credits_h2>Translation
+<credits_h2>Traduction
 <credits_body>Jesús García Corredera
 <credits_body>Salvador Tintoré
 <credits_body>
 <credits_h2>Tests
 <credits_body>Jesús García Corredera
 <credits_body>
-<credits_h2>Recording Studio
+<credits_h2>Studio d'enregistrement
 <credits_body>Best Digital
 <credits_body>
-<credits_h2>Sound Engineers
+<credits_h2>Ingénieurs du son
 <credits_body>Víctor Castillo
 <credits_body>Ismael Yagüe
 <credits_body>
-<credits_h2>Actors’ direction
+<credits_h2>Direction artistique
 <credits_body>Rafael Gómez Rodríguez
 <credits_body>
-<credits_h2>Actors
+<credits_h2>Acteurs
 <credits_body>Agbeth: Cholo Moratall
 <credits_body>Gotai: Peyo García
 <credits_body>Kujin: Yolanda Quesada
@@ -563,37 +443,37 @@
 <credits_body>
 <credits_body>
 <credits_body>
-<credits_h1>Quality Assurance
+<credits_h1>Assurance Qualité
 <credits_body>
 <credits_h1>Ubisoft
 <credits_body> 
-<credits_h2>QA Manager
+<credits_h2>Responsable assurance qualité
 <credits_body>Marius Tudorel Potirniche
 <credits_body> 
-<credits_h2>Lead Tester
+<credits_h2>Testeur principal
 <credits_body>Liviu Galateanu
 <credits_body> 
-<credits_h2>Platform Specialist Manager
+<credits_h2>Responsable spécialiste plateforme
 <credits_body>Mircea Nutu
 <credits_body> 
-<credits_h2>Platform Specialist
+<credits_h2>Spécialiste plateforme
 <credits_body>Ionut Preda
 <credits_body> 
-<credits_h2>Data Manager
+<credits_h2>Responsable données
 <credits_body>Marius Mardale
 <credits_body> 
-<credits_h2>Hardware Manager
+<credits_h2>Responsable matériel
 <credits_body>Bogdan Maniosu
 <credits_body> 
 <credits_h1>Revo Solutions
 <credits_body> 
-<credits_h2>Lead Tester
+<credits_h2>Testeur principal
 <credits_body>Vlad “eNDril” Olteanu 
 <credits_body> 
-<credits_h2>Lead Assistant
+<credits_h2>Assistant principal
 <credits_body>Constantin “Berserker” Schohterus
 <credits_body> 
-<credits_h2>Testers
+<credits_h2>Testeurs
 <credits_body>Adrian Madalin Predescu
 <credits_body>Adrian “Marmo” Mateescu
 <credits_body>Alexandru George “Garidu” Dragoiu
@@ -612,11 +492,11 @@
 <credits_body>Mihai “Gushteru” Glaveanu
 <credits_body>Mihail Gröling
 <credits_body> 
-<credits_h2>Hardware Specialist
+<credits_h2>Spécialiste matériel
 <credits_body>Constantin Schohterus
 <credits_body>
 <credits_body>
-<credits_h2>Compatibility tests
+<credits_h2>Tests de compatibilité
 <credits_body>David Levesque
 <credits_body>Martial Antoine
 <credits_body>

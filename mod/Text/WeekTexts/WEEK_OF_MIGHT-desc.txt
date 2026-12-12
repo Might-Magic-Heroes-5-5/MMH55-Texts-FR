@@ -1,1 +1,1 @@
-﻿Les dégâts physiques sont augmentés de 10% pendant les combats.
+﻿Lors des combats, les dommages infligés par les attaques physiques sont augmentés de 50%.

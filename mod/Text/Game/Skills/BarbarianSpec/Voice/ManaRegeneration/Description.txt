@@ -1,1 +1,1 @@
-﻿Double la vitesse de récupération du Mana du Héros.
+﻿Augmente de 100% la vitesse de récupération du Mana du Héros.

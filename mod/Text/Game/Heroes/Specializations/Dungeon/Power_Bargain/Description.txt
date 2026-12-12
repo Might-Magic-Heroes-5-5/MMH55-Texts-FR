@@ -1,1 +1,1 @@
-﻿Catalyseur : Le coût en mana des sorts amplifiés est réduit de 20 % + 0,25 % par niveau de héros.
+﻿Réduit de 5% le coût en Mana des sorts Amplifiés, +1% par Niveau du Héros.

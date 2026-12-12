@@ -1,1 +1,1 @@
-﻿Téléporte les créatures de la ville la plus proche vers le héros au prix de 1 mana par créature.<color_default><br>L'apprentissage de ce sort nécessite un héros de niveau 5. Aucune compétence magique n'est requise.
+﻿Invoque des créatures se trouvant dans la Cité la plus proche en consommant 75% du total de Points de Mouvement du Héros.<br>Ce sort requiert un Héros de Niveau 10 pour être appris. Aucune compétence magique n'est nécessaire.

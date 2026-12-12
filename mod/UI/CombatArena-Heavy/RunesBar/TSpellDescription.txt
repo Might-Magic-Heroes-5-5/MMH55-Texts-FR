@@ -1,1 +1,1 @@
-﻿<body><color_header><value=desc>
+﻿<body><value=desc>

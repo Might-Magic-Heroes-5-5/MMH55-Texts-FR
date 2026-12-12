@@ -1,1 +1,1 @@
-﻿Les principaux attributs du héros et son armée. Ici, vous pouvez réorganiser les troupes du héros et découvrir leurs caractéristiques.
+﻿Cette fenêtre affiche des renseignements sur les attributs principaux de votre Héros et sur ses troupes. Vous pouvez réorganiser ici les créatures qui composent l'armée de votre Héros et échanger des troupes entre deux Héros.

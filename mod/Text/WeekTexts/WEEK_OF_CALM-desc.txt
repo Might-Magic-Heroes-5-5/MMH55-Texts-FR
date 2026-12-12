@@ -1,1 +1,1 @@
-﻿L'initiative de toutes les créatures des factions Necropole, Inferno et Dongeon est réduite de 5% pendant les combats.
+﻿Lors des combats, l'Initiative de toutes les créatures Inferno, du Donjon, du Bastion et de la Nécropole est réduite de 20%.
